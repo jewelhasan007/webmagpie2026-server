@@ -61,4 +61,10 @@ app.get("/debug-resend", (req, res) => {
     resend_key_length: process.env.RESEND_API_KEY?.length || 0 // ✅ add this
   });
 });
+
+const PORT = process.env.PORT || 5000;
+
+app.listen(PORT, () => {
+  console.log(`✅ Server successfully running on port ${PORT}`);
+});
 export default app; // ✅ This is all Vercel needs
